@@ -1,0 +1,2 @@
+Lab - Build a Email Masker
+For requirements follow the reference [Email Masker requirements link reference](https://www.freecodecamp.org/learn/full-stack-developer/lab-email-masker/build-an-email-masker)
